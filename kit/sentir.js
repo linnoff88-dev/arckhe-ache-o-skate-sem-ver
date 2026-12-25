@@ -1,4 +1,4 @@
-/* sentir.js — achar o skate só pelas juntas (modelo simplificado, INEMA).
+/* sentir.js — achar o skate só pelas juntas (modelo simplificado, ARCKHÉ AI).
  *
  * Vista de lado: x = para a direita, z = para cima, em metros. O chão é z = 0.
  * O robô manda o pé descer até um ponto ABAIXO do chão. Quem para o pé é o que estiver no caminho:

@@ -9,7 +9,7 @@
   $('guia').textContent = X.guia; $('guia').href = '../guia/' + (lang === 'pt' ? '' : lang + '/');
   if (Q.get('limpo') === '1') document.body.classList.add('limpo');
   var reduz = matchMedia('(prefers-reduced-motion: reduce)').matches, semFrase = Q.get('frase') === '0';
-  var COR = { chao: '#8b93a7', shape: '#5eead4', ponta: '#FACC15' };
+  var COR = { chao: '#8b93a7', shape: '#5eead4', ponta: '#6C67BD' };
   var AR = 0.30; /* altura do pé parado no ar */
 
   /* x = onde está o pé; z = altura do pé; luz 0..1; passo = pernada ao andar */
@@ -37,7 +37,7 @@
     var a = M.angulos(t[0] - q[0], t[1] - q[1]), j = [q[0] + G.coxa * Math.sin(a.quadril), q[1] - G.coxa * Math.cos(a.quadril)];
     var c1 = frente ? '#eef1f7' : '#8f98ab', c2 = frente ? '#d5dbe7' : '#7b8497';
     membro(j, t, 0.075, c2); membro(q, j, 0.10, c1); peDe(t, frente ? '#3d4557' : '#2b3140');
-    bola(j, 0.052, '#2a3040'); bola(j, 0.026, frente && S.sente ? '#FACC15' : '#5b657a'); bola(t, 0.028, '#2a3040');
+    bola(j, 0.052, '#2a3040'); bola(j, 0.026, frente && S.sente ? '#6C67BD' : '#5b657a'); bola(t, 0.028, '#2a3040');
     return j;
   }
   function skate(alfa) {
@@ -95,10 +95,10 @@
     var j = perna(q, [S.x, S.z + G.tornozelo], true);
     if (S.sente) {
       cx.strokeStyle = 'rgba(250,204,21,.8)'; cx.lineWidth = 3; cx.beginPath(); cx.arc(px(j[0]), py(j[1]), 0.085 * esc, 0, 7); cx.stroke();
-      texto(X.joelho + ' +' + n1(S.sente.difJoelho) + '°', px(j[0] + 0.12), py(j[1] + 0.02), tam, '#FACC15', px(j[0]) > W * 0.7 ? undefined : 'left');
+      texto(X.joelho + ' +' + n1(S.sente.difJoelho) + '°', px(j[0] + 0.12), py(j[1] + 0.02), tam, '#6C67BD', px(j[0]) > W * 0.7 ? undefined : 'left');
     }
     /* resposta e gabarito */
-    if (S.resp !== null) bandeira(S.resp, X.resposta, '#38bdf8', 0.40, tam);
+    if (S.resp !== null) bandeira(S.resp, X.resposta, '#697B93', 0.40, tam);
     if (L > 0.5) bandeira(M.pontaDireita(S.sk), X.aqui, '#4ade80', 0.27, tam);
     cv.setAttribute('aria-label', $('frase').textContent || X.h1);
   }

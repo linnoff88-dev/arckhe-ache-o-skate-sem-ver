@@ -1,6 +1,6 @@
 # 🛹 Ache o skate sem ver
 
-[![Ache o skate sem ver](guia/assets/banner.jpg)](https://inematds.github.io/ache-o-skate-sem-ver/guia/)
+[![Ache o skate sem ver](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ache-o-skate-sem-ver/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -8,7 +8,7 @@
 
 Um robô humanoide anda de skate sem usar câmera: ele sente a prancha pelas próprias juntas. Ache o skate sem ver é um simulador grátis para você entender essa ideia e tentar fazer igual. A sala está escura, você escolhe onde o robô pisa e lê no joelho dele se ali tem chão ou skate. Serve para quem viu o vídeo e ficou curioso, para professor e para quem gosta de montar coisas. Precisa só de um navegador. É um modelo simplificado, com medidas de exemplo: não é o método da pesquisa.
 
-📖 **Guia de uso:** https://inematds.github.io/ache-o-skate-sem-ver/guia/ · 🕹️ **Simulador:** https://inematds.github.io/ache-o-skate-sem-ver/kit/ · 🛠️ **Construir do zero:** [PLAYBOOK.md](PLAYBOOK.md)
+📖 **Guia de uso:** https://linnoff88-dev.github.io/arckhe-ache-o-skate-sem-ver/guia/ · 🕹️ **Simulador:** https://linnoff88-dev.github.io/arckhe-ache-o-skate-sem-ver/kit/ · 🛠️ **Construir do zero:** [PLAYBOOK.md](PLAYBOOK.md)
 
 🎬 [Vídeo explicativo (1 min 59 s): Este robô anda de skate sem câmera: como ele sabe onde está a prancha?](https://www.youtube.com/watch?v=PmJK7efuT98)
 
@@ -17,7 +17,7 @@ Um robô humanoide anda de skate sem usar câmera: ele sente a prancha pelas pr�
 **Pedido para colar na sua IA (Claude Code ou Codex):**
 
 ```text
-Leia o repositório https://github.com/inematds/ache-o-skate-sem-ver (o README e o arquivo kit/sentir.js).
+Leia o repositório https://github.com/linnoff88-dev/arckhe-ache-o-skate-sem-ver (o README e o arquivo kit/sentir.js).
 Me explique em linguagem simples como a diferença entre o ângulo pedido e o ângulo medido no joelho mostra onde está o skate.
 Não instale nem mude nada antes do meu sim. Com o meu sim, baixe o kit, rode os testes e mostre que passaram.
 ```
@@ -52,7 +52,7 @@ Este kit serve para você entender como um robô sente o skate sem câmera e ten
 
 | # | Passo | Comando / o que acontece | Quem |
 |---|---|---|---|
-| 1 | Baixar | `git clone https://github.com/inematds/ache-o-skate-sem-ver && cd ache-o-skate-sem-ver` | 🧠 |
+| 1 | Baixar | `git clone https://github.com/linnoff88-dev/arckhe-ache-o-skate-sem-ver && cd ache-o-skate-sem-ver` | 🧠 |
 | 2 | Conferir a conta | `node --test tests/sentir.test.js` → 10 testes passando | ⚙️ |
 | 3 | Abrir | abrir `kit/index.html` no navegador (não precisa de servidor) | 🧠 |
 | 4 | Experimentar | mudar uma medida ou o erro do sensor em `G`, no `kit/sentir.js`, e recarregar a página | 🧠 |
@@ -89,6 +89,6 @@ Não simula equilíbrio, rodas, velocidade nem manobra, e a prancha não se mexe
 - [The Blind Skateboarder, arXiv:2612.11084](https://arxiv.org/abs/2612.11084), Aditya Bhatt e colegas, DFKI, TU Darmstadt e Universidade Tongji, 07/12/2026 (em inglês)
 - [Página do projeto](https://aditya.bhatts.org/TheBlindSkateboarder/), com os vídeos reais e uma [simulação no navegador](https://aditya.bhatts.org/TheBlindSkateboarder/#play) (em inglês)
 
-A pesquisa não é do INEMA. As imagens de robô deste guia são ilustrações feitas com IA ou telas do simulador.
+A pesquisa não é do ARCKHÉ AI. As imagens de robô deste guia são ilustrações feitas com IA ou telas do simulador.
 
-Conteúdo aberto do [INEMA.CLUB](https://inema.club). Licença no arquivo [LICENSE](LICENSE).
+Conteúdo aberto do [ARCKHÉ AI](https://github.com/linnoff88-dev/arckhe-ache-o-skate-sem-ver). Licença no arquivo [LICENSE](LICENSE).

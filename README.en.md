@@ -1,6 +1,6 @@
 # 🛹 Find the board blind
 
-[![Find the board blind](guia/assets/banner-en.jpg)](https://inematds.github.io/ache-o-skate-sem-ver/guia/en/)
+[![Find the board blind](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ache-o-skate-sem-ver/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -8,7 +8,7 @@
 
 A humanoid robot rides a skateboard without using a camera: it feels the board through its own joints. Find the board blind is a free simulator that helps you understand this idea and try to do the same. The room is dark, you choose where the robot steps, and you read from its knee whether there is floor or board at that spot. It is for anyone who saw the video and got curious, for teachers and for people who like building things. All you need is a browser. It is a simplified model, with example measurements: it is not the method used in the research.
 
-📖 **User guide:** https://inematds.github.io/ache-o-skate-sem-ver/guia/en/ · 🕹️ **Simulator:** https://inematds.github.io/ache-o-skate-sem-ver/kit/?lang=en · 🛠️ **Build it from scratch:** [PLAYBOOK.en.md](PLAYBOOK.en.md)
+📖 **User guide:** https://linnoff88-dev.github.io/arckhe-ache-o-skate-sem-ver/guia/en/ · 🕹️ **Simulator:** https://linnoff88-dev.github.io/arckhe-ache-o-skate-sem-ver/kit/?lang=en · 🛠️ **Build it from scratch:** [PLAYBOOK.en.md](PLAYBOOK.en.md)
 
 🎬 [Explainer video (1 min 59 s, in Portuguese): This robot skateboards with no camera: how does it know where the board is?](https://www.youtube.com/watch?v=PmJK7efuT98)
 
@@ -17,7 +17,7 @@ A humanoid robot rides a skateboard without using a camera: it feels the board t
 **Prompt to paste into your AI (Claude Code or Codex):**
 
 ```text
-Read the repository https://github.com/inematds/ache-o-skate-sem-ver (the README and the file kit/sentir.js).
+Read the repository https://github.com/linnoff88-dev/arckhe-ache-o-skate-sem-ver (the README and the file kit/sentir.js).
 Explain to me in plain language how the difference between the requested angle and the measured angle at the knee shows where the board is.
 Don't install or change anything until I say yes. Once I say yes, download the kit, run the tests and show that they passed.
 ```
@@ -52,7 +52,7 @@ This kit helps you understand how a robot feels the board without a camera, and 
 
 | # | Step | Command / what happens | Who |
 |---|---|---|---|
-| 1 | Download | `git clone https://github.com/inematds/ache-o-skate-sem-ver && cd ache-o-skate-sem-ver` | 🧠 |
+| 1 | Download | `git clone https://github.com/linnoff88-dev/arckhe-ache-o-skate-sem-ver && cd ache-o-skate-sem-ver` | 🧠 |
 | 2 | Check the math | `node --test tests/sentir.test.js` → 10 tests passing | ⚙️ |
 | 3 | Open | open `kit/index.html` in the browser (no server needed) | 🧠 |
 | 4 | Experiment | change a measurement or the sensor error in `G`, in `kit/sentir.js`, and reload the page | 🧠 |
@@ -89,6 +89,6 @@ It doesn't simulate balance, wheels, speed or tricks, and the board doesn't move
 - [The Blind Skateboarder, arXiv:2612.11084](https://arxiv.org/abs/2612.11084), Aditya Bhatt and colleagues, DFKI, TU Darmstadt and Tongji University, December 7, 2026
 - [Project page](https://aditya.bhatts.org/TheBlindSkateboarder/), with the real videos and a [simulation in the browser](https://aditya.bhatts.org/TheBlindSkateboarder/#play)
 
-The research is not INEMA's. The robot images in this guide are AI-made illustrations or screenshots of the simulator.
+The research is not ARCKHÉ AI's. The robot images in this guide are AI-made illustrations or screenshots of the simulator.
 
-Open content from [INEMA.CLUB](https://inema.club). License in the [LICENSE](LICENSE) file.
+Open content from [ARCKHÉ AI](https://arckhe). License in the [LICENSE](LICENSE) file.

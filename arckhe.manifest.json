@@ -1,0 +1,42 @@
+{
+ "schema": "arckhe/v1",
+ "repo": "arckhe-ache-o-skate-sem-ver",
+ "nucleo": "N11",
+ "pilar": "",
+ "camada": "projeto",
+ "ponto_entrada": "",
+ "entry_point_curatorado": false,
+ "capacidades": [
+  "curso",
+  "guia-trilingue"
+ ],
+ "dependencias": [],
+ "irmaos_recomendados": [
+  "arckhe-casa-que-avisa",
+  "arckhe-ejrrobotica",
+  "arckhe-ejrrobotica-v2"
+ ],
+ "evidencias": {
+  "capa": true,
+  "favicon": true,
+  "index_raiz": true,
+  "guia_bytes": 55370,
+  "rota_conteudo": "guia/es/index.html",
+  "guia_en": true,
+  "guia_es": true,
+  "testes": true,
+  "codigo": false,
+  "readme_generico": false
+ },
+ "rubrica": {
+  "conteudo": 20,
+  "descoberta": 20,
+  "executabilidade": 8,
+  "navegacao": 20,
+  "conectividade": 0,
+  "total": 68
+ },
+ "origem": "reconciliado-2026-12-25",
+ "fonte_unica": "NUCLEOS.md + _49_nucleos_map.json",
+ "nucleo_titulo": "Robótica e IA embarcada (MOSTRATEC, gêmeos, hardware aberto)"
+}
